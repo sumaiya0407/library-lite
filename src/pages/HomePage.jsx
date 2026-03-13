@@ -1,14 +1,12 @@
-import { Carousel, Image } from "react-bootstrap";
 
 const HomePage = () => {
     return (
         <>
-            <section>
+            <section >
                 <section >
                     <div className=" img-con">
                         <div className=" img-wrapper">
-
-                            <img src="/logos/tn-logo-2.png"/>
+                            <img src="/logos/FP.jpg"/>
                         </div>
                     </div>
                 </section>

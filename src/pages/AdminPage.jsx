@@ -7,31 +7,31 @@ const AdminPage = () => {
                 <section className=" bg-dark p-1 text-white rounded mb-2">
                     <h3>Book Updates</h3>
                     <div className=" d-flex column-gap-1 p-1">
-                        <div className=" card card-body bg-success text-white d-flex justify-content-center align-items-center">
+                        <div className=" card card-body bg-primary text-white d-flex justify-content-center align-items-center">
                             <FaPlus size={25} />
                             <p className=" pt-2"> Add book</p>
                             <Button
-                                variant="light"
+                                variant="dark"
                                 className=" align-self-stretch"
                             >
                                 Add
                             </Button>
                         </div>
-                        <div className=" card card-body bg-warning text-white d-flex justify-content-center align-items-center">
+                        <div className=" card card-body bg-primary text-white d-flex justify-content-center align-items-center">
                             <FaEdit size={25} />
                             <p className="pt-2"> Edit book</p>
                             <Button
-                                variant="light"
+                                variant="dark"
                                 className=" align-self-stretch"
                             >
                                 Edit
                             </Button>
                         </div>
-                        <div className=" card card-body bg-danger text-white d-flex justify-content-center align-items-center">
+                        <div className=" card card-body bg-primary text-white d-flex justify-content-center align-items-center">
                             <FaMinus size={25} />
                             <p className="  pt-2"> Delete book</p>
                             <Button
-                                variant="light"
+                                variant="dark"
                                 className=" align-self-stretch"
                             >
                                 Delete
@@ -53,7 +53,7 @@ const AdminPage = () => {
                                                 htmlFor="book-id"
                                                 className=" form-label"
                                             >
-                                                Enter id:
+                                                Enter ISBN:
                                             </label>
                                             <br />
                                             <input
@@ -121,7 +121,7 @@ const AdminPage = () => {
                                                 htmlFor="book-id"
                                                 className=" form-label"
                                             >
-                                                Enter id:
+                                                Enter ISBN:
                                             </label>
                                             <br />
                                             <input

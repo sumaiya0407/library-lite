@@ -5,27 +5,10 @@ const Footer = () => {
         <section className=" bg-dark d-flex flex-column row-gap-2">
             <section className=" pt-2">
                 <Accordion>
-                    <Accordion.Item eventKey="0">
-                        <Accordion.Header>Contact info</Accordion.Header>
-                        <Accordion.Body>
-                            Lorem ipsum dolor sit amet consectetur adipisicing
-                            elit. Repudiandae quod earum porro eos? Inventore
-                            dignissimos ab beatae maiores a esse nulla ullam
-                            optio, quas ipsam, consequatur quae excepturi sed
-                            iure consequuntur distinctio! Doloremque eius
-                            deserunt magni? Dolores tenetur fugiat labore a
-                            asperiores? Laboriosam dolor iure dolorum ullam
-                            nesciunt omnis reiciendis.
-                        </Accordion.Body>
-                    </Accordion.Item>
                     <Accordion.Item eventKey="1">
-                        <Accordion.Header>Library info</Accordion.Header>
+                        <Accordion.Header>Library Timing info</Accordion.Header>
                         <Accordion.Body>
-                           <p>
-                            Located at : <br/>
-                            No. 33–35, Thiru Vi Ka Salai,<br /> near the Simmakkal Bus
-                            Stop, <br /> Madurai-625001
-                           </p>
+                           
                            <p>
                             Timing : <br />
                             Morning 8AM to Night 8PM
@@ -63,7 +46,7 @@ const Footer = () => {
                                                 id="feedback-area"
                                                 className=" form-control flex-grow-1 border rounded mb-2"
                                             />
-                                            <p>Character count: </p>
+                                            <p>Character count:  </p>
                                           
                                         
                                         </div>

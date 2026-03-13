@@ -19,7 +19,7 @@ const NavigationBar = () => {
                             className="me-2"
                             src="/logos/tn-logo-2.png"
                         />
-                        <p className=" m-0 fw-bold">TamilNadu library</p>
+                        <p className=" m-0 fw-bold">District Central Library</p>
                     </div>
                 </Navbar.Brand>
                 <Navbar.Toggle aria-controls="Navbar-nav" />
